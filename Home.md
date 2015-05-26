@@ -1,27 +1,39 @@
-Welcome to the CS372 wiki!
+# Email Protocol Project Thing
 
-Mail -- Have client save - have as a command
- 
-Client-server chat program
-    Person to person chatting
-    And many-to-many
-        
-Peer-to-peer Private Message
+Create an email protocol that can send emails between two users on two different email severs.
+
+Message Header
+`typedef struct message_s{`
+    `char status_code[STATUS_CODE_LEN];`
+    `char ip_source[IP_CHAR_LEN] ;`
+    `char ip_dest[IP_CHAR_LEN] ;`
+    `char user_source[MAX_USER_NAME];`
+    `char user_dest[MAX_USER_NAME];`
+    `char subject[MAX_SUBJECT];`
+    `long header_len;`
+    `char message[MAX_MESSAGE_LEN];`
+`} message_t;`
+
+
+# Files
+
+
+## client.c
+*client.h header file*
+
+
+
+## sever.c
+*sever.h header file*
+
+## header.h
+
+Header used by both client and server. Contains message header and other pound defines.
+
 
 To-Do List
 ==========
-1. Project Proposal - Everyone
-  1. TCP vs UDP - TCP makes more sense
-2. Connect-Sockets - Miles
-  1. Server open to clients 
-  2. Two clients connect to client
-     1. And send messages between
 
-1. Commands - Chris - Harrison
-    1. Mail
-    2. List
-    3. Send a file
-    4. Private Message a user
  
 
 
