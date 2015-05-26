@@ -2,24 +2,16 @@
 
 Create an email protocol that can send emails between two users on two different email severs.
 
+## Files
 
-
-Files
-
-client.c
-*client.h header file*
-
-
-server.c
-*server.h header file*
-
-header.h
-
-Header used by both client and server. Contains message header and other pound defines.
+1. client.c
+  * client.h header file*
+2. server.c
+ * server.h header file*
+3. header.h
+ * Header used by both client and server. Contains message header and other pound defines.
 
 Message Header
-
-
 ```c
 typedef struct message_s{
     char status_code[STATUS_CODE_LEN];
@@ -32,9 +24,6 @@ typedef struct message_s{
     char message[MAX_MESSAGE_LEN];
 } message_t;
 ```
-
-To-Do List
-==========
 
  
 
