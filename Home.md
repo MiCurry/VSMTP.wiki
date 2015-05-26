@@ -21,7 +21,7 @@ Header used by both client and server. Contains message header and other pound d
 
 Message Header
 
-`typedef struct message_s{
+typedef struct message_s{
     char status_code[STATUS_CODE_LEN];
     char ip_source[IP_CHAR_LEN] ;
     char ip_dest[IP_CHAR_LEN] ;
@@ -30,7 +30,7 @@ Message Header
     char subject[MAX_SUBJECT];
     long header_len;
     char message[MAX_MESSAGE_LEN];
-} message_t;`
+} message_t;
 
 To-Do List
 ==========
