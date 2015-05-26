@@ -3,6 +3,7 @@
 Create an email protocol that can send emails between two users on two different email severs.
 
 Message Header
+
 `typedef struct message_s{`
     `char status_code[STATUS_CODE_LEN];`
     `char ip_source[IP_CHAR_LEN] ;`
