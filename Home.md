@@ -5,11 +5,16 @@ Create an email protocol that can send emails between two users on two different
 ## Files
 
 1. client.c
-  * client.h header file*
+
+   client.h header file
+
 2. server.c
- * server.h header file*
+
+   server.h header file
+
 3. header.h
- * Header used by both client and server. Contains message header and other pound defines.
+
+   Header used by both client and server. Contains message header and other pound defines.
 
 Message Header
 ```c
